@@ -1,0 +1,16 @@
+symbol,companyName,sector,initialPrice,volatility,drift,marketCapBillions
+RELIANCE.NS,Reliance Industries Ltd.,Energy,1385.00,0.0110,0.0002,18750.0
+TCS.NS,Tata Consultancy Services,Technology,3940.00,0.0105,0.0002,14250.0
+HDFCBANK.NS,HDFC Bank Ltd.,Banking,1760.00,0.0095,0.0002,13400.0
+INFY.NS,Infosys Ltd.,Technology,1880.00,0.0125,0.0002,7800.0
+ICICIBANK.NS,ICICI Bank Ltd.,Banking,1295.00,0.0110,0.0002,9120.0
+SBIN.NS,State Bank of India,Banking,825.00,0.0140,0.0002,7360.0
+BHARTIARTL.NS,Bharti Airtel Ltd.,Telecom,1610.00,0.0120,0.0002,9180.0
+ITC.NS,ITC Ltd.,FMCG,478.00,0.0085,0.0001,5980.0
+LT.NS,Larsen & Toubro Ltd.,Infrastructure,3640.00,0.0130,0.0002,5010.0
+BAJFINANCE.NS,Bajaj Finance Ltd.,Finance,6890.00,0.0160,0.0002,4270.0
+AXISBANK.NS,Axis Bank Ltd.,Banking,1155.00,0.0135,0.0002,3580.0
+WIPRO.NS,Wipro Ltd.,Technology,565.00,0.0145,0.0001,2960.0
+MARUTI.NS,Maruti Suzuki India,Automobile,11450.00,0.0125,0.0002,3600.0
+SUNPHARMA.NS,Sun Pharmaceutical,Healthcare,1820.00,0.0115,0.0002,4370.0
+TITAN.NS,Titan Company Ltd.,Consumer,3290.00,0.0135,0.0002,2920.0

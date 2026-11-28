@@ -1,0 +1,26 @@
+# Compiled outputs
+target/
+out/
+build/
+
+# Secrets & local runtime config
+.env
+.env.*
+
+# Runtime database & generated data
+data/
+data/*.db
+data/*.mv.db
+data/*.trace.db
+data/exports/
+data/audit-trades.log
+
+# Frontend node artifacts
+frontend/node_modules/
+frontend/dist/
+
+# IDE & OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

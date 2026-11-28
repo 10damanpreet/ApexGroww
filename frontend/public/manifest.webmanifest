@@ -1,0 +1,16 @@
+{
+  "name": "ApexGroww — Stocks, Mutual Funds & Wealth Terminal",
+  "short_name": "ApexGroww",
+  "description": "Real-world NSE/BSE paper trading, FIFO tax P&L, AMFI Mutual Funds/SIPs, Price Alerts & Portfolio Analytics.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#00b386",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><rect width='128' height='128' rx='28' fill='%2300b386'/><text x='64' y='78' text-anchor='middle' font-size='54' font-family='sans-serif' font-weight='bold' fill='white'>AG</text></svg>",
+      "sizes": "128x128",
+      "type": "image/svg+xml"
+    }
+  ]
+}
